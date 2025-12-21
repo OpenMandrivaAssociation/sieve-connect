@@ -16,6 +16,7 @@ Requires:	perl-Term-ReadKey
 Suggests:	perl-Pod-Simple
 Suggests:	perl-Term-ReadLine-Gnu
 
+BuildRequires:	make
 %description
 This is sieve-connect.  A client for the ManageSieve protocol, as
 specified in RFC 5804.  Historically, this was MANAGESIEVE as implemented
