@@ -1,10 +1,10 @@
 Name:		sieve-connect
 Version:	0.90
-Release:	1
+Release:	2
 Summary:	A client for the ManageSieve protocol
 Group:		Networking/Mail
 License:	BSD
-URL:		https://people.spodhuis.org/phil.pennock/software/
+URL:		https://github.com/philpennock/sieve-connect
 Source0:	http://people.spodhuis.org/phil.pennock/software/%{name}-%{version}.tar.bz2
 BuildArch:	noarch
 Requires:	perl
